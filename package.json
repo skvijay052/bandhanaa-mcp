@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "agents": "latest",
-    "@modelcontextprotocol/server": "2.3.1",
+    "agents": "0.34.1",
+    "@modelcontextprotocol/server": "2.4.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
